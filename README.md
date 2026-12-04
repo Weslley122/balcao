@@ -34,6 +34,32 @@ Exemplo real do subtítulo da Visão geral: *"Joelho PVC 25 mm 90° dura mais 0 
 - **Tema claro e escuro**, seguindo o sistema operacional por padrão e sem o "piscar" de tema claro ao abrir.
 - **Responsivo**: menu lateral recolhível no celular.
 
+## Telas
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/estoque.png" alt="Tela de Estoque"></td>
+    <td width="50%"><img src="docs/financeiro.png" alt="Tela de Financeiro"></td>
+  </tr>
+  <tr>
+    <td><b>Estoque</b>: ordenado pelo que acaba primeiro, com giro diário e cobertura em dias comparada ao prazo do fornecedor.</td>
+    <td><b>Financeiro</b>: resultado do período, contas a pagar e a receber, para onde foi o dinheiro e como os clientes pagaram.</td>
+  </tr>
+  <tr>
+    <td><img src="docs/clientes.png" alt="Tela de Clientes"></td>
+    <td><img src="docs/visao-geral-escuro.png" alt="Visão geral no tema escuro"></td>
+  </tr>
+  <tr>
+    <td><b>Clientes</b>: compras nos últimos 30 dias, fiado em aberto e vencido, última compra.</td>
+    <td><b>Tema escuro</b>: segue o sistema operacional; os gráficos leem as cores de variáveis CSS e acompanham a troca.</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/celular.png" alt="Visão geral no celular" width="300"><br>
+  <b>No celular</b>: menu recolhível e indicadores reorganizados para tela estreita.
+</p>
+
 ## Decisões de arquitetura
 
 ### Uma fonte de verdade, mudanças só por ações
