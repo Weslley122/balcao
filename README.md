@@ -2,7 +2,7 @@
 
 Sistema de gestão para loja de bairro: no caso, uma loja de materiais de construção. Cobre **produtos, estoque, clientes (com fiado), financeiro e ocorrências** em uma única aplicação React que roda inteira no navegador, sem backend.
 
-![Visão geral do Balcão](docs/visao-geral.jpg)
+![Visão geral do Balcão](docs/visao-geral.png)
 
 ## Por que existe
 
